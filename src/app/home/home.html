@@ -1,0 +1,24 @@
+<div style="max-width: 900px; padding: 24px; margin: auto">
+  <p>横方向</p>
+  <igx-splitter [type]="horizontal" style="height: 250px; background-color: #e4ffab">
+    <igx-splitter-pane>{{ lorem }}</igx-splitter-pane>
+    <igx-splitter-pane>{{ lorem }}</igx-splitter-pane>
+  </igx-splitter>
+
+  <p>縦方向</p>
+  <igx-splitter [type]="vertical" style="height: 400px; background-color: #ffabab">
+    <igx-splitter-pane size="200px">{{ lorem }}</igx-splitter-pane>
+    <igx-splitter-pane size="200px">{{ lorem }}</igx-splitter-pane>
+  </igx-splitter>
+
+  <p>縦横の組み合わせ</p>
+  <igx-splitter [type]="horizontal" style="height: 500px; background-color: #c3c3ff">
+    <igx-splitter-pane>{{ lorem }}</igx-splitter-pane>
+    <igx-splitter-pane>
+      <igx-splitter [type]="vertical">
+        <igx-splitter-pane>{{ lorem }}</igx-splitter-pane>
+        <igx-splitter-pane>{{ lorem }}</igx-splitter-pane>
+      </igx-splitter>
+    </igx-splitter-pane>
+  </igx-splitter>
+</div>
